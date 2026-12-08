@@ -888,7 +888,6 @@ a {
   color: var(--ink-dark);
   font-weight: 700;
   font-size: 0.88rem;
-  transform: rotate(-1.5deg);
 }
 
 .phone-sticker {
